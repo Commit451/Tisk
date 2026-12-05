@@ -1,8 +1,19 @@
 # Tisk
 
-[![Build Status](https://travis-ci.org/Commit451/Tisk.svg?branch=master)](https://travis-ci.org/Commit451/Tisk) [![](https://jitpack.io/v/Commit451/Tisk.svg)](https://jitpack.io/#Commit451/Tisk)
-
 Convert from GCM Tasks to RxJava types
+
+[![Build](https://github.com/Commit451/Tisk/actions/workflows/ci.yml/badge.svg)](https://github.com/Commit451/Tisk/actions/workflows/ci.yml)
+[![Maven Central](https://img.shields.io/maven-central/v/com.commit451/tisk.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/com.commit451/tisk)
+
+## Dependency
+
+Add `mavenCentral()` to your dependency repositories, then use the latest published version:
+
+```kotlin
+dependencies {
+    implementation("com.commit451:tisk:1.0.3")
+}
+```
 
 ## Usage
 Tasks can be converted to a `Single`, `Observable`, or `Completable`
